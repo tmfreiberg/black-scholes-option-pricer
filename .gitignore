@@ -57,3 +57,6 @@ excluded/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ---- Agent scratch (commit messages) ----
+tmp/
