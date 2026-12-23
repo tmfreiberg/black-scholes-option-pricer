@@ -111,7 +111,7 @@ class TestStaticContent:
 
 class TestEditors:
     def test_every_cell_became_an_editor(self, page: object) -> None:
-        """Nine live cells in the document; each should instantiate."""
+        """The document has eleven live cells; require at least nine to instantiate."""
         assert page.locator(CELL).count() >= 9  # type: ignore[attr-defined]
 
     def test_the_install_is_visible(self, page: object) -> None:

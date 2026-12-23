@@ -108,8 +108,8 @@ warn_unreachable = true
 enable_error_code = ["possibly-undefined", "redundant-expr", "truthy-bool"]
 
 [[tool.mypy.overrides]]
-# playwright is installed only in the publish workflow, where the browser smoke test
-# runs against the built site. It is not part of the library's development set.
+# playwright is in the dev extra for the browser smoke test, which runs only against a
+# built site (BSM_SITE_DIR). The package never imports it.
 module = ["scipy.*", "matplotlib.*", "mpmath.*", "playwright.*"]
 ignore_missing_imports = true
 

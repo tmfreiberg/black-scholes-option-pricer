@@ -1,8 +1,9 @@
 """Command-line interface.
 
-Every capability the library offers is reachable from a shell, so any claim made in the
-documentation can be checked with a one-line command rather than a Python session. The
-entry point is ``bsm``.
+Prices, Greeks, implied volatility, price surfaces and the scenario log are reachable
+from a shell, so those results can be checked with a one-line command rather than a
+Python session. Jump-diffusion prices and the smile have no command. The entry point is
+``bsm``.
 
 Percentages at the boundary
 ---------------------------
