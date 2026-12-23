@@ -9,7 +9,7 @@ website:
   repo-url: https://github.com/tmfreiberg/black-scholes-option-pricer
   repo-subdir: docs
   repo-actions: [source, issue]
-  page-footer: "MIT licensed. Built from the repository on every push to main."
+  page-footer: "MIT licensed. Rebuilt from the repository when the page or the package changes on main."
 
 format:
   live-html:

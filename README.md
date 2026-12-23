@@ -170,9 +170,9 @@ mypy src tests
 pytest --cov
 ```
 
-All three gate every push and pull request in CI, with the test suite running on
-Python 3.11 to 3.14. Doctests are collected and executed, so the examples in every
-docstring are tests and cannot drift from the code.
+All three gate every pull request and every push to `main` in CI, with the test suite
+running on Python 3.11 to 3.14. Doctests are collected and executed, so the examples in
+every docstring are tests and cannot drift from the code.
 
 `mypy` runs in strict mode with `possibly-undefined` enabled — an error code that is
 not part of `--strict`, and worth having, since a name read on a branch where it was
@@ -190,8 +190,9 @@ cannot verify. Each ignore silences that one code and no other.
 
 ## Command line
 
-Everything the library does is reachable from a shell, so any claim in the documentation
-can be checked in one line.
+Prices, Greeks, implied volatility, price surfaces and the scenario log are reachable from
+a shell, so those results can be checked in one line. Jump-diffusion prices and the smile
+have no command; use them from Python.
 
 ```
 bsm price --spot 100 --strike 100 --rate 5 --maturity 1 --volatility 20
@@ -208,9 +209,9 @@ ever sees a percentage.
 ## The document
 
 `docs/index.qmd` is a Quarto document whose code cells run this package in the reader's
-browser through Pyodide. There is no server and nothing precomputed: `micropip` installs
-the released wheel from PyPI client-side, so the code that runs is the code a reader
-would get from `pip install bsm-pricer`.
+browser through Pyodide. There is no server, and no cell's output is precomputed:
+`micropip` installs the released wheel from PyPI client-side, so the code that runs is
+the code a reader would get from `pip install bsm-pricer`.
 
 This is what the no-SciPy decision bought. The package depends only on NumPy, so the
 wheel is `py3-none-any` and the runtime is small enough to load in a few seconds. The

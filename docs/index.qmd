@@ -29,7 +29,7 @@ import numpy as np
 ::: {.callout-note appearance="simple"}
 Every code cell on this page is live. The cell above installs `bsm-pricer` from PyPI into
 a Python runtime running in your browser; everything below then runs against it. Nothing
-is sent anywhere and nothing was precomputed. Edit a number and press run.
+is sent anywhere and no cell's output was precomputed. Edit a number and press run.
 
 The runtime takes several seconds to load the first time, so the figures and prose are
 static and readable immediately. The install is shown rather than hidden deliberately: a
